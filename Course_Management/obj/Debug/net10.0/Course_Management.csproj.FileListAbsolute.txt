@@ -1,0 +1,14 @@
+C:\Users\nijat\source\repos\C#\Course_Management\Course_Management\bin\Debug\net10.0\Course_Management.exe
+C:\Users\nijat\source\repos\C#\Course_Management\Course_Management\bin\Debug\net10.0\Course_Management.deps.json
+C:\Users\nijat\source\repos\C#\Course_Management\Course_Management\bin\Debug\net10.0\Course_Management.runtimeconfig.json
+C:\Users\nijat\source\repos\C#\Course_Management\Course_Management\bin\Debug\net10.0\Course_Management.dll
+C:\Users\nijat\source\repos\C#\Course_Management\Course_Management\bin\Debug\net10.0\Course_Management.pdb
+C:\Users\nijat\source\repos\C#\Course_Management\Course_Management\obj\Debug\net10.0\Course_Management.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nijat\source\repos\C#\Course_Management\Course_Management\obj\Debug\net10.0\Course_Management.AssemblyInfoInputs.cache
+C:\Users\nijat\source\repos\C#\Course_Management\Course_Management\obj\Debug\net10.0\Course_Management.AssemblyInfo.cs
+C:\Users\nijat\source\repos\C#\Course_Management\Course_Management\obj\Debug\net10.0\Course_Management.csproj.CoreCompileInputs.cache
+C:\Users\nijat\source\repos\C#\Course_Management\Course_Management\obj\Debug\net10.0\Course_Management.dll
+C:\Users\nijat\source\repos\C#\Course_Management\Course_Management\obj\Debug\net10.0\refint\Course_Management.dll
+C:\Users\nijat\source\repos\C#\Course_Management\Course_Management\obj\Debug\net10.0\Course_Management.pdb
+C:\Users\nijat\source\repos\C#\Course_Management\Course_Management\obj\Debug\net10.0\Course_Management.genruntimeconfig.cache
+C:\Users\nijat\source\repos\C#\Course_Management\Course_Management\obj\Debug\net10.0\ref\Course_Management.dll
